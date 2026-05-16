@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LIFELINK: Blood Donation Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-red': {
+                '50': '#fff0f0',
+                '100': '#ffdede',
+                '200': '#ffc2c2',
+                '300': '#ff9b9b',
+                '400': '#ff6464',
+                '500': '#ff3d3d',
+                '600': '#ef2323',
+                '700': '#c81818',
+                '800': '#a41919',
+                '900': '#871c1c',
+                '950': '#4a0a0a',
+              },
+            }
+          }
+        }
+      }
+    </script>
+  <script type="module" src="/index.tsx"></script>
+<script type="importmap">
+{
+  "imports": {
+    "vite": "https://aistudiocdn.com/vite@^7.2.6",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.10.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-slate-50 antialiased">
+    <div id="root"></div>
+  </body>
+</html>
